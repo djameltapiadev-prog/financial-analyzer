@@ -1,0 +1,416 @@
+fecha,concepto,tipo,categoria,importe
+2025-01-01,Cuotas Seguridad Social,Gasto,,-2960.78
+2025-01-01,Figma Organization,Gasto,,-74.68
+2025-01-01,Notion Team,Gasto,,-47.45
+2025-01-01,Google Workspace (8 cuentas),Gasto,,-97.05
+2025-01-02,Alquiler oficina Calle Aragon,Gasto,,-1413.05
+2025-01-02,Adobe Creative Cloud (5 licencias),Gasto,,-296.46
+2025-01-02,Slack Pro,Gasto,,-97.27
+2025-01-03,Nomina - Maria Lopez (Account Manager),Gasto,,-2419.34
+2025-01-03,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2139.82
+2025-01-03,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1524.4
+2025-01-03,Suministros oficina (luz/agua/internet),Gasto,,-280.77
+2025-01-04,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2057.36
+2025-01-04,Nomina - Lucia Vega (Community Manager),Gasto,,-1705.27
+2025-01-05,Asesoria fiscal y contable,Gasto,,-376.66
+2025-01-07,Gestion de campanas Google Ads - Boutique Marla,Ingreso,,921.92
+2025-01-07,Evento networking (asistencia),Gasto,,-125.65
+2025-01-09,SEO mensual - Restaurante La Pampa SL,Ingreso,,537.51
+2025-01-09,Compra monitor,Gasto,,-347.21
+2025-01-10,Gestion de campanas Google Ads - Constructora Norte SA,Ingreso,,5030.05
+2025-01-12,Desarrollo web - Hosteleria Brisa SL,Ingreso,,1709.84
+2025-01-14,Compra ordenador portatil,Gasto,,-1443.34
+2025-01-17,Publicidad propia (LinkedIn),Gasto,,-314.47
+2025-01-19,Compra monitor,Gasto,,-323.83
+2025-01-22,Gestion de campanas Google Ads - AutoEscuela Acelera,Ingreso,,1004.28
+2025-01-24,Comida cliente Constructora Norte SA,Gasto,,-75.19
+2025-01-24,Evento networking (asistencia),Gasto,,-129.17
+2025-01-29,Comida cliente BlueOcean Retail SL,Gasto,,-98.92
+2025-02-01,Nomina - Lucia Vega (Community Manager),Gasto,,-1738.9
+2025-02-01,Adobe Creative Cloud (5 licencias),Gasto,,-290.87
+2025-02-01,Figma Organization,Gasto,,-74.47
+2025-02-02,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2262.55
+2025-02-02,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1538.32
+2025-02-02,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2145.94
+2025-02-02,Suministros oficina (luz/agua/internet),Gasto,,-285.08
+2025-02-02,Notion Team,Gasto,,-49.03
+2025-02-02,Google Workspace (8 cuentas),Gasto,,-95.13
+2025-02-02,Asesoria fiscal y contable,Gasto,,-373.68
+2025-02-02,Subcontrata freelance desarrollador,Gasto,,-643.5
+2025-02-03,Cuotas Seguridad Social,Gasto,,-2893.25
+2025-02-04,Nomina - Maria Lopez (Account Manager),Gasto,,-2455.32
+2025-02-04,Alquiler oficina Calle Aragon,Gasto,,-1474.57
+2025-02-04,Slack Pro,Gasto,,-93.29
+2025-02-06,Hotel y dietas,Gasto,,-310.13
+2025-02-08,Consultoria estrategia digital - BlueOcean Retail SL,Ingreso,,2219.79
+2025-02-08,Compra monitor,Gasto,,-317.08
+2025-02-10,Consultoria estrategia digital - Tienda Online ModaYa,Ingreso,,1816.14
+2025-02-10,Compra monitor,Gasto,,-242.5
+2025-02-11,Hotel y dietas,Gasto,,-131.45
+2025-02-14,SEO mensual - Boutique Marla,Ingreso,,569.56
+2025-02-15,Compra monitor,Gasto,,-209.17
+2025-02-16,Evento networking (asistencia),Gasto,,-349.36
+2025-02-17,Curso formacion equipo,Gasto,,-420.9
+2025-02-17,Viaje reunion Restaurante La Pampa SL,Gasto,,-346.17
+2025-02-18,Subcontrata freelance desarrollador,Gasto,,-838.6
+2025-02-20,Cena navidad equipo,Gasto,,-748.18
+2025-02-22,Branding e identidad visual - Inmobiliaria Costa SLU,Ingreso,,2652.08
+2025-02-22,Gestion de campanas Meta Ads - Tech4U Soluciones SL,Ingreso,,3321.28
+2025-02-23,Consultoria estrategia digital - Clinica Dental Sonrisa,Ingreso,,614.32
+2025-02-24,Consultoria estrategia digital - Restaurante La Pampa SL,Ingreso,,448.36
+2025-02-24,"Material oficina (papel, toner, etc.)",Gasto,,-132.4
+2025-02-25,Publicidad propia (LinkedIn),Gasto,,-329.63
+2025-03-01,Nomina - Lucia Vega (Community Manager),Gasto,,-1682.78
+2025-03-01,Slack Pro,Gasto,,-93.23
+2025-03-01,Google Workspace (8 cuentas),Gasto,,-97.2
+2025-03-01,Comida cliente Clinica Dental Sonrisa,Gasto,,-179.51
+2025-03-02,Subcontrata freelance disenador,Gasto,,-896.05
+2025-03-02,"Material oficina (papel, toner, etc.)",Gasto,,-85.37
+2025-03-03,Nomina - Maria Lopez (Account Manager),Gasto,,-2385.38
+2025-03-03,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2248.09
+2025-03-03,Cuotas Seguridad Social,Gasto,,-2881.92
+2025-03-03,Alquiler oficina Calle Aragon,Gasto,,-1422.04
+2025-03-03,Adobe Creative Cloud (5 licencias),Gasto,,-293.84
+2025-03-04,Curso formacion equipo,Gasto,,-331.86
+2025-03-05,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1486.6
+2025-03-05,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2087.36
+2025-03-05,Suministros oficina (luz/agua/internet),Gasto,,-272.24
+2025-03-05,Figma Organization,Gasto,,-74.71
+2025-03-05,Notion Team,Gasto,,-46.89
+2025-03-05,Asesoria fiscal y contable,Gasto,,-380.45
+2025-03-06,Comida cliente Constructora Norte SA,Gasto,,-95.06
+2025-03-09,Comida cliente Tienda Online ModaYa,Gasto,,-103.78
+2025-03-11,Consultoria estrategia digital - Tienda Online ModaYa,Ingreso,,1119.14
+2025-03-11,Viaje reunion Tech4U Soluciones SL,Gasto,,-363.92
+2025-03-12,Gestion de campanas Google Ads - AutoEscuela Acelera,Ingreso,,1214.65
+2025-03-16,Publicidad propia (LinkedIn),Gasto,,-309.88
+2025-03-16,Subcontrata freelance disenador,Gasto,,-493.65
+2025-03-16,Comida cliente Clinica Dental Sonrisa,Gasto,,-163.01
+2025-03-17,Viaje reunion Restaurante La Pampa SL,Gasto,,-183.08
+2025-03-19,Diseno grafico corporativo - Clinica Dental Sonrisa,Ingreso,,664.56
+2025-03-21,Curso formacion equipo,Gasto,,-434.94
+2025-03-21,Cena navidad equipo,Gasto,,-1406.67
+2025-03-22,Publicidad propia (Google Ads),Gasto,,-472.19
+2025-03-26,SEO mensual - Boutique Marla,Ingreso,,1489.52
+2025-03-27,Gestion redes sociales - BlueOcean Retail SL,Ingreso,,2365.67
+2025-03-30,Evento networking (asistencia),Gasto,,-139.26
+2025-03-31,Subcontrata freelance disenador,Gasto,,-276.15
+2025-03-31,Hotel y dietas,Gasto,,-177.65
+2025-04-01,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2182.08
+2025-04-01,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2115.52
+2025-04-01,Slack Pro,Gasto,,-94.46
+2025-04-02,Nomina - Maria Lopez (Account Manager),Gasto,,-2426.91
+2025-04-02,Suministros oficina (luz/agua/internet),Gasto,,-280.91
+2025-04-02,Figma Organization,Gasto,,-75.8
+2025-04-02,Google Workspace (8 cuentas),Gasto,,-94.87
+2025-04-03,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1540.4
+2025-04-03,Nomina - Lucia Vega (Community Manager),Gasto,,-1722.41
+2025-04-03,Alquiler oficina Calle Aragon,Gasto,,-1434.88
+2025-04-03,Notion Team,Gasto,,-48.33
+2025-04-04,Cuotas Seguridad Social,Gasto,,-2951.26
+2025-04-04,Adobe Creative Cloud (5 licencias),Gasto,,-293.59
+2025-04-05,Asesoria fiscal y contable,Gasto,,-378.4
+2025-04-09,Branding e identidad visual - Restaurante La Pampa SL,Ingreso,,857.27
+2025-04-09,Gestion de campanas Meta Ads - AutoEscuela Acelera,Ingreso,,1204.63
+2025-04-10,Cena navidad equipo,Gasto,,-1484.41
+2025-04-12,Compra monitor,Gasto,,-365.3
+2025-04-21,Diseno grafico corporativo - Boutique Marla,Ingreso,,719.32
+2025-04-21,Viaje reunion Constructora Norte SA,Gasto,,-310.67
+2025-04-21,Comida cliente Restaurante La Pampa SL,Gasto,,-149.53
+2025-04-21,Cena navidad equipo,Gasto,,-1031.35
+2025-04-24,Desarrollo web - Tienda Online ModaYa,Ingreso,,1114.35
+2025-04-24,Publicidad propia (LinkedIn),Gasto,,-182.57
+2025-04-25,"Material oficina (papel, toner, etc.)",Gasto,,-108.81
+2025-04-28,Gestion redes sociales - Inmobiliaria Costa SLU,Ingreso,,3363.2
+2025-04-29,Publicidad propia (LinkedIn),Gasto,,-257.32
+2025-04-30,"Material oficina (papel, toner, etc.)",Gasto,,-55.91
+2025-05-01,Slack Pro,Gasto,,-96.99
+2025-05-01,Curso formacion equipo,Gasto,,-446.98
+2025-05-01,"Material oficina (papel, toner, etc.)",Gasto,,-83.36
+2025-05-02,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2096.62
+2025-05-02,Alquiler oficina Calle Aragon,Gasto,,-1435.66
+2025-05-02,Suministros oficina (luz/agua/internet),Gasto,,-282.9
+2025-05-02,Adobe Creative Cloud (5 licencias),Gasto,,-300.43
+2025-05-02,Figma Organization,Gasto,,-72.86
+2025-05-03,Nomina - Maria Lopez (Account Manager),Gasto,,-2415.36
+2025-05-03,Nomina - Lucia Vega (Community Manager),Gasto,,-1716.2
+2025-05-04,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2195.38
+2025-05-04,Asesoria fiscal y contable,Gasto,,-373.03
+2025-05-04,"Material oficina (papel, toner, etc.)",Gasto,,-88.63
+2025-05-04,Cena navidad equipo,Gasto,,-1195.77
+2025-05-05,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1515.81
+2025-05-05,Cuotas Seguridad Social,Gasto,,-2952.74
+2025-05-05,Notion Team,Gasto,,-49.39
+2025-05-05,Google Workspace (8 cuentas),Gasto,,-95.74
+2025-05-05,Comida cliente BlueOcean Retail SL,Gasto,,-154.42
+2025-05-08,Consultoria estrategia digital - Clinica Dental Sonrisa,Ingreso,,433.41
+2025-05-10,Subcontrata freelance desarrollador,Gasto,,-1462.05
+2025-05-11,Subcontrata freelance desarrollador,Gasto,,-743.78
+2025-05-15,Inversion rebranding agencia,Gasto,,-4500
+2025-05-16,Compra monitor,Gasto,,-356.38
+2025-05-16,Publicidad propia (LinkedIn),Gasto,,-390.58
+2025-05-16,Hotel y dietas,Gasto,,-227.98
+2025-05-20,Subcontrata freelance desarrollador,Gasto,,-951.97
+2025-05-20,Compra ordenador portatil,Gasto,,-926.06
+2025-05-21,Diseno grafico corporativo - Hosteleria Brisa SL,Ingreso,,1500.82
+2025-05-22,Compra ordenador portatil,Gasto,,-1677.62
+2025-05-22,Curso formacion equipo,Gasto,,-224.22
+2025-05-23,Publicidad propia (LinkedIn),Gasto,,-378.03
+2025-05-26,Gestion de campanas Google Ads - Restaurante La Pampa SL,Ingreso,,885.54
+2025-05-28,Gestion de campanas Google Ads - Boutique Marla,Ingreso,,658.16
+2025-05-30,Evento networking (asistencia),Gasto,,-224.59
+2025-06-01,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2153.48
+2025-06-01,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1535.34
+2025-06-01,Alquiler oficina Calle Aragon,Gasto,,-1428.18
+2025-06-02,Nomina - Maria Lopez (Account Manager),Gasto,,-2399.19
+2025-06-02,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2135.08
+2025-06-02,Google Workspace (8 cuentas),Gasto,,-95.69
+2025-06-02,Subcontrata freelance disenador,Gasto,,-433.85
+2025-06-03,Viaje reunion Hosteleria Brisa SL,Gasto,,-133.24
+2025-06-04,Suministros oficina (luz/agua/internet),Gasto,,-279.27
+2025-06-04,Figma Organization,Gasto,,-75.43
+2025-06-04,Asesoria fiscal y contable,Gasto,,-385.56
+2025-06-04,Subcontrata freelance disenador,Gasto,,-484.57
+2025-06-04,Compra ordenador portatil,Gasto,,-1311.15
+2025-06-04,Evento networking (asistencia),Gasto,,-327.35
+2025-06-05,Nomina - Lucia Vega (Community Manager),Gasto,,-1666.94
+2025-06-05,Cuotas Seguridad Social,Gasto,,-2943.73
+2025-06-05,Adobe Creative Cloud (5 licencias),Gasto,,-297.97
+2025-06-05,Notion Team,Gasto,,-48.32
+2025-06-05,Slack Pro,Gasto,,-94.58
+2025-06-06,Subcontrata freelance disenador,Gasto,,-893.52
+2025-06-07,Gestion de campanas Meta Ads - Tech4U Soluciones SL,Ingreso,,1754.0
+2025-06-09,SEO mensual - BlueOcean Retail SL,Ingreso,,3525.16
+2025-06-09,Cena navidad equipo,Gasto,,-1267.83
+2025-06-11,Desarrollo web - Constructora Norte SA,Ingreso,,6402.21
+2025-06-14,Consultoria estrategia digital - Inmobiliaria Costa SLU,Ingreso,,2568.17
+2025-06-18,Subcontrata freelance desarrollador,Gasto,,-1343.51
+2025-06-19,Hotel y dietas,Gasto,,-342.03
+2025-06-20,Viaje reunion Hosteleria Brisa SL,Gasto,,-191.35
+2025-06-22,Branding e identidad visual - Hosteleria Brisa SL,Ingreso,,976.06
+2025-06-23,Compra monitor,Gasto,,-386.64
+2025-06-24,Gestion de campanas Google Ads - Restaurante La Pampa SL,Ingreso,,480.77
+2025-06-26,Subcontrata freelance desarrollador,Gasto,,-1008.82
+2025-06-26,Hotel y dietas,Gasto,,-243.87
+2025-06-26,Curso formacion equipo,Gasto,,-229.54
+2025-06-29,Compra ordenador portatil,Gasto,,-1729.38
+2025-06-30,Subcontrata freelance disenador,Gasto,,-644.59
+2025-07-01,Nomina - Lucia Vega (Community Manager),Gasto,,-1677.01
+2025-07-01,Suministros oficina (luz/agua/internet),Gasto,,-286.6
+2025-07-01,Notion Team,Gasto,,-48.59
+2025-07-01,Compra software CRM HubSpot anual,Gasto,,-3200
+2025-07-02,Nomina - Maria Lopez (Account Manager),Gasto,,-2392.81
+2025-07-02,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2098.06
+2025-07-02,Cuotas Seguridad Social,Gasto,,-2987.8
+2025-07-02,Adobe Creative Cloud (5 licencias),Gasto,,-288.6
+2025-07-02,Figma Organization,Gasto,,-74.47
+2025-07-03,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2244.86
+2025-07-03,Alquiler oficina Calle Aragon,Gasto,,-1430.14
+2025-07-03,Slack Pro,Gasto,,-94.51
+2025-07-03,Viaje reunion BlueOcean Retail SL,Gasto,,-122.18
+2025-07-04,Google Workspace (8 cuentas),Gasto,,-96.25
+2025-07-04,Asesoria fiscal y contable,Gasto,,-370.02
+2025-07-05,SEO mensual - AutoEscuela Acelera,Ingreso,,1043.14
+2025-07-05,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1523.92
+2025-07-07,SEO mensual - Hosteleria Brisa SL,Ingreso,,1683.54
+2025-07-08,Subcontrata freelance desarrollador,Gasto,,-1479.02
+2025-07-08,Viaje reunion Boutique Marla,Gasto,,-350.52
+2025-07-09,Publicidad propia (Google Ads),Gasto,,-219.63
+2025-07-10,Publicidad propia (Google Ads),Gasto,,-646.75
+2025-07-13,Subcontrata freelance desarrollador,Gasto,,-1239.16
+2025-07-15,Gestion de campanas Meta Ads - Boutique Marla,Ingreso,,747.91
+2025-07-15,Cena navidad equipo,Gasto,,-1269.72
+2025-07-19,Consultoria estrategia digital - Tech4U Soluciones SL,Ingreso,,2744.88
+2025-07-22,Publicidad propia (Google Ads),Gasto,,-419.47
+2025-07-25,Publicidad propia (LinkedIn),Gasto,,-437.74
+2025-07-25,Publicidad propia (Google Ads),Gasto,,-372.93
+2025-07-25,Comida cliente BlueOcean Retail SL,Gasto,,-179.83
+2025-07-26,Subcontrata freelance desarrollador,Gasto,,-755.6
+2025-07-29,Curso formacion equipo,Gasto,,-262.61
+2025-07-30,"Material oficina (papel, toner, etc.)",Gasto,,-75.96
+2025-07-31,Publicidad propia (Google Ads),Gasto,,-732.85
+2025-08-01,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2258.88
+2025-08-01,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2084.93
+2025-08-01,Figma Organization,Gasto,,-74.71
+2025-08-01,Viaje reunion Clinica Dental Sonrisa,Gasto,,-184.55
+2025-08-02,Suministros oficina (luz/agua/internet),Gasto,,-285.04
+2025-08-03,Nomina - Lucia Vega (Community Manager),Gasto,,-1745.16
+2025-08-03,Adobe Creative Cloud (5 licencias),Gasto,,-294.79
+2025-08-04,Cuotas Seguridad Social,Gasto,,-2994.87
+2025-08-04,Notion Team,Gasto,,-47.68
+2025-08-04,Slack Pro,Gasto,,-96.28
+2025-08-04,Asesoria fiscal y contable,Gasto,,-380.78
+2025-08-04,Hotel y dietas,Gasto,,-132.05
+2025-08-05,Nomina - Maria Lopez (Account Manager),Gasto,,-2384.08
+2025-08-05,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1532.11
+2025-08-05,Alquiler oficina Calle Aragon,Gasto,,-1453.33
+2025-08-05,Google Workspace (8 cuentas),Gasto,,-98.42
+2025-08-05,Publicidad propia (Google Ads),Gasto,,-724.16
+2025-08-06,Cena navidad equipo,Gasto,,-1211.15
+2025-08-08,Viaje reunion Clinica Dental Sonrisa,Gasto,,-263.71
+2025-08-10,Publicidad propia (LinkedIn),Gasto,,-359.31
+2025-08-11,Branding e identidad visual - BlueOcean Retail SL,Ingreso,,2442.61
+2025-08-12,Branding e identidad visual - Restaurante La Pampa SL,Ingreso,,761.68
+2025-08-12,Gestion de campanas Meta Ads - Constructora Norte SA,Ingreso,,7505.17
+2025-08-13,Compra ordenador portatil,Gasto,,-1729.07
+2025-08-14,Cena navidad equipo,Gasto,,-1075.52
+2025-08-14,Evento networking (asistencia),Gasto,,-177.23
+2025-08-15,"Material oficina (papel, toner, etc.)",Gasto,,-75.65
+2025-08-16,Desarrollo web - Clinica Dental Sonrisa,Ingreso,,348.47
+2025-08-16,Publicidad propia (Google Ads),Gasto,,-494.16
+2025-08-18,Diseno grafico corporativo - Tienda Online ModaYa,Ingreso,,1965.31
+2025-08-21,Comida cliente Clinica Dental Sonrisa,Gasto,,-124.39
+2025-08-21,"Material oficina (papel, toner, etc.)",Gasto,,-143.88
+2025-08-22,Viaje reunion Hosteleria Brisa SL,Gasto,,-111.91
+2025-08-25,Publicidad propia (LinkedIn),Gasto,,-200.09
+2025-08-26,Gestion de campanas Google Ads - Boutique Marla,Ingreso,,967.02
+2025-08-30,Subcontrata freelance desarrollador,Gasto,,-1142.32
+2025-08-31,Subcontrata freelance desarrollador,Gasto,,-1155.5
+2025-09-01,Nomina - Maria Lopez (Account Manager),Gasto,,-2413.23
+2025-09-01,Adobe Creative Cloud (5 licencias),Gasto,,-290.62
+2025-09-01,Slack Pro,Gasto,,-93.43
+2025-09-01,Google Workspace (8 cuentas),Gasto,,-97.62
+2025-09-01,Curso formacion equipo,Gasto,,-498.27
+2025-09-02,Nomina - Lucia Vega (Community Manager),Gasto,,-1687.67
+2025-09-02,Asesoria fiscal y contable,Gasto,,-385.8
+2025-09-03,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2059.9
+2025-09-03,Cuotas Seguridad Social,Gasto,,-2941.98
+2025-09-03,Notion Team,Gasto,,-46.71
+2025-09-04,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2145.08
+2025-09-04,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1467.21
+2025-09-04,Alquiler oficina Calle Aragon,Gasto,,-1472.73
+2025-09-04,Suministros oficina (luz/agua/internet),Gasto,,-276.27
+2025-09-04,Hotel y dietas,Gasto,,-330.23
+2025-09-05,Figma Organization,Gasto,,-74.87
+2025-09-05,Compra monitor,Gasto,,-247.89
+2025-09-05,Curso formacion equipo,Gasto,,-366.2
+2025-09-06,Subcontrata freelance disenador,Gasto,,-680.26
+2025-09-07,Gestion de campanas Google Ads - Tech4U Soluciones SL,Ingreso,,2699.93
+2025-09-07,Publicidad propia (Google Ads),Gasto,,-576.08
+2025-09-08,Cena navidad equipo,Gasto,,-1499.12
+2025-09-09,Compra ordenador portatil,Gasto,,-1481.31
+2025-09-09,Hotel y dietas,Gasto,,-220.25
+2025-09-10,Publicidad propia (Google Ads),Gasto,,-500.28
+2025-09-12,Compra monitor,Gasto,,-427.65
+2025-09-13,Desarrollo web - Constructora Norte SA,Ingreso,,3511.85
+2025-09-16,Cena navidad equipo,Gasto,,-935.92
+2025-09-17,SEO mensual - AutoEscuela Acelera,Ingreso,,988.51
+2025-09-17,Compra monitor,Gasto,,-284.97
+2025-09-17,Subcontrata freelance disenador,Gasto,,-317.34
+2025-09-18,Publicidad propia (Google Ads),Gasto,,-753.12
+2025-09-19,Gestion de campanas Meta Ads - BlueOcean Retail SL,Ingreso,,3049.1
+2025-09-20,Auditoria SEO interna externa,Gasto,,-1800
+2025-09-23,Publicidad propia (LinkedIn),Gasto,,-168.97
+2025-09-26,Subcontrata freelance disenador,Gasto,,-884.79
+2025-10-01,Nomina - Maria Lopez (Account Manager),Gasto,,-2356.71
+2025-10-01,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1466.36
+2025-10-01,Alquiler oficina Calle Aragon,Gasto,,-1459.21
+2025-10-01,Adobe Creative Cloud (5 licencias),Gasto,,-303.23
+2025-10-01,Viaje reunion Boutique Marla,Gasto,,-352.75
+2025-10-02,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2216.02
+2025-10-02,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2108.06
+2025-10-02,Cuotas Seguridad Social,Gasto,,-2997.24
+2025-10-02,Suministros oficina (luz/agua/internet),Gasto,,-284.67
+2025-10-02,Slack Pro,Gasto,,-94.41
+2025-10-02,Google Workspace (8 cuentas),Gasto,,-93.56
+2025-10-02,Viaje reunion Tech4U Soluciones SL,Gasto,,-180.98
+2025-10-03,Nomina - Lucia Vega (Community Manager),Gasto,,-1696.43
+2025-10-03,Figma Organization,Gasto,,-75.35
+2025-10-03,Asesoria fiscal y contable,Gasto,,-370.92
+2025-10-04,Notion Team,Gasto,,-48.22
+2025-10-04,Hotel y dietas,Gasto,,-150.4
+2025-10-05,Curso formacion equipo,Gasto,,-463.06
+2025-10-06,Diseno grafico corporativo - Boutique Marla,Ingreso,,1419.39
+2025-10-09,Branding e identidad visual - Restaurante La Pampa SL,Ingreso,,748.3
+2025-10-09,Publicidad propia (LinkedIn),Gasto,,-221.25
+2025-10-11,Hotel y dietas,Gasto,,-167.2
+2025-10-15,Comida cliente Tienda Online ModaYa,Gasto,,-166.11
+2025-10-16,Comida cliente Inmobiliaria Costa SLU,Gasto,,-77.9
+2025-10-17,Comida cliente Inmobiliaria Costa SLU,Gasto,,-164.38
+2025-10-18,Subcontrata freelance desarrollador,Gasto,,-1193.76
+2025-10-22,Viaje reunion Tech4U Soluciones SL,Gasto,,-387.81
+2025-10-22,"Material oficina (papel, toner, etc.)",Gasto,,-98.63
+2025-10-23,Gestion de campanas Google Ads - Inmobiliaria Costa SLU,Ingreso,,3261.95
+2025-10-23,Gestion de campanas Google Ads - Clinica Dental Sonrisa,Ingreso,,456.8
+2025-10-23,SEO mensual - Tienda Online ModaYa,Ingreso,,2694.87
+2025-10-25,Publicidad propia (Google Ads),Gasto,,-383.72
+2025-10-26,Gestion de campanas Meta Ads - Hosteleria Brisa SL,Ingreso,,1060.15
+2025-10-28,Compra monitor,Gasto,,-339.09
+2025-11-01,Alquiler oficina Calle Aragon,Gasto,,-1478.04
+2025-11-01,Comida cliente Inmobiliaria Costa SLU,Gasto,,-155.12
+2025-11-02,Viaje reunion Tech4U Soluciones SL,Gasto,,-285.35
+2025-11-02,Subcontrata freelance desarrollador,Gasto,,-1267.51
+2025-11-03,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1525.44
+2025-11-03,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2104.13
+2025-11-03,Nomina - Lucia Vega (Community Manager),Gasto,,-1656.03
+2025-11-03,Suministros oficina (luz/agua/internet),Gasto,,-278.88
+2025-11-03,Slack Pro,Gasto,,-97.65
+2025-11-04,Cuotas Seguridad Social,Gasto,,-2863.74
+2025-11-04,Adobe Creative Cloud (5 licencias),Gasto,,-297.4
+2025-11-04,Figma Organization,Gasto,,-75.93
+2025-11-04,Asesoria fiscal y contable,Gasto,,-386.26
+2025-11-04,Compra ordenador portatil,Gasto,,-1771.56
+2025-11-05,Gestion de campanas Meta Ads - Boutique Marla,Ingreso,,1251.86
+2025-11-05,Nomina - Maria Lopez (Account Manager),Gasto,,-2450.44
+2025-11-05,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2240.33
+2025-11-05,Notion Team,Gasto,,-47.07
+2025-11-05,Google Workspace (8 cuentas),Gasto,,-96.67
+2025-11-07,Gestion de campanas Meta Ads - AutoEscuela Acelera,Ingreso,,1398.76
+2025-11-11,Publicidad propia (LinkedIn),Gasto,,-227.54
+2025-11-12,Publicidad propia (Google Ads),Gasto,,-700.22
+2025-11-13,Consultoria estrategia digital - Inmobiliaria Costa SLU,Ingreso,,4542.85
+2025-11-13,SEO mensual - Tech4U Soluciones SL,Ingreso,,2847.24
+2025-11-13,Curso formacion equipo,Gasto,,-442.53
+2025-11-16,Diseno grafico corporativo - Hosteleria Brisa SL,Ingreso,,1508.24
+2025-11-17,Subcontrata freelance desarrollador,Gasto,,-1232.09
+2025-11-18,Compra monitor,Gasto,,-357.06
+2025-11-19,Gestion redes sociales - Clinica Dental Sonrisa,Ingreso,,635.85
+2025-11-19,Publicidad propia (LinkedIn),Gasto,,-160.1
+2025-11-21,Viaje reunion Inmobiliaria Costa SLU,Gasto,,-168.01
+2025-11-21,Evento networking (asistencia),Gasto,,-117.4
+2025-11-23,Subcontrata freelance desarrollador,Gasto,,-1043.02
+2025-11-26,Comida cliente Constructora Norte SA,Gasto,,-96.2
+2025-11-26,Curso formacion equipo,Gasto,,-445.43
+2025-11-28,Publicidad propia (Google Ads),Gasto,,-526.74
+2025-11-29,Subcontrata freelance desarrollador,Gasto,,-1161.98
+2025-12-01,Nomina - Sara Costa (Disenadora Junior),Gasto,,-1529.77
+2025-12-01,Asesoria fiscal y contable,Gasto,,-390.22
+2025-12-02,Nomina - Jorge Ruiz (Disenador Senior),Gasto,,-2169.43
+2025-12-02,Suministros oficina (luz/agua/internet),Gasto,,-285.9
+2025-12-02,Comida cliente Inmobiliaria Costa SLU,Gasto,,-109.2
+2025-12-03,Adobe Creative Cloud (5 licencias),Gasto,,-294.78
+2025-12-03,Figma Organization,Gasto,,-76.34
+2025-12-03,Slack Pro,Gasto,,-96.15
+2025-12-03,Curso formacion equipo,Gasto,,-443.6
+2025-12-04,Nomina - Pablo Mendez (Especialista SEO),Gasto,,-2072.14
+2025-12-04,Nomina - Lucia Vega (Community Manager),Gasto,,-1673.87
+2025-12-04,Cuotas Seguridad Social,Gasto,,-2962.36
+2025-12-04,Alquiler oficina Calle Aragon,Gasto,,-1435.77
+2025-12-04,Subcontrata freelance disenador,Gasto,,-264.26
+2025-12-05,Nomina - Maria Lopez (Account Manager),Gasto,,-2390.72
+2025-12-05,Notion Team,Gasto,,-47.37
+2025-12-05,Google Workspace (8 cuentas),Gasto,,-96.32
+2025-12-06,Compra monitor,Gasto,,-296.52
+2025-12-07,Gestion de campanas Google Ads - Tienda Online ModaYa,Ingreso,,2629.61
+2025-12-08,Gestion redes sociales - Clinica Dental Sonrisa,Ingreso,,739.06
+2025-12-08,Evento networking (asistencia),Gasto,,-214.89
+2025-12-11,Cena navidad equipo,Gasto,,-1499.66
+2025-12-12,Hotel y dietas,Gasto,,-317.83
+2025-12-13,Comida cliente Hosteleria Brisa SL,Gasto,,-168.15
+2025-12-14,"Material oficina (papel, toner, etc.)",Gasto,,-104.51
+2025-12-16,"Material oficina (papel, toner, etc.)",Gasto,,-79.45
+2025-12-18,Publicidad propia (LinkedIn),Gasto,,-351.96
+2025-12-18,Publicidad propia (Google Ads),Gasto,,-204.86
+2025-12-21,Gestion redes sociales - Constructora Norte SA,Ingreso,,7281.23
+2025-12-23,Publicidad propia (Google Ads),Gasto,,-422.61
+2025-12-24,Gestion redes sociales - BlueOcean Retail SL,Ingreso,,2225.92
+2025-12-24,Hotel y dietas,Gasto,,-220.77
+2025-12-24,Publicidad propia (LinkedIn),Gasto,,-454.36
+2025-12-25,Viaje reunion Hosteleria Brisa SL,Gasto,,-300.38
+2025-12-26,Gestion redes sociales - Tech4U Soluciones SL,Ingreso,,2736.09
+2025-12-26,Publicidad propia (Google Ads),Gasto,,-398.47
+2025-12-26,"Material oficina (papel, toner, etc.)",Gasto,,-114.83
+2025-12-26,Cena navidad equipo,Gasto,,-779.34
+2025-12-27,SEO mensual - Hosteleria Brisa SL,Ingreso,,1194.46
+2025-12-27,Publicidad propia (Google Ads),Gasto,,-656.22
+2025-12-28,Comida cliente Boutique Marla,Gasto,,-149.36

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+
+output/*.html
+output/*.pdf
+data/transactions_categorized.csv
+*.db
+*.db-journal
+.~lock.*
+
+.DS_Store
+Thumbs.db
